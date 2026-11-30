@@ -64,11 +64,11 @@ HCOP cuenta con acceso real en el inicio, el catálogo, su página y el menú. L
 
 `kind` admite `app`, `demo` o `docs`; las URL deben ser absolutas y HTTPS. El texto de estado distingue el tipo y alcance de cada proyecto; tener una página informativa no implica acceso público a su aplicación.
 
-## Contacto pendiente
+## Contacto
 
-El correo institucional es **`neuratale-contacto@neuratale.com.ar`**, configurado en `src/site-config.json`. El formulario prepara el mensaje en el navegador y lo abre en la aplicación de correo del visitante mediante `mailto:`; también permite copiarlo o descargarlo. No hay envío a ningún servidor.
+El correo institucional es **`contact@neuratale.com.ar`**, configurado en `src/site-config.json`. El formulario prepara el mensaje en el navegador y lo abre en la aplicación de correo del visitante mediante `mailto:`; también permite copiarlo o descargarlo. No hay envío a ningún servidor.
 
-Cuando se confirme el correo real, reemplazalo en esa configuración y reconstruí el sitio. El botón de correo preparado abrirá la aplicación de correo de la persona visitante; no es un envío automático ni requiere backend. La copia y descarga siguen disponibles como alternativa.
+Si cambia el correo, reemplazalo en esa configuración y reconstruí el sitio. El botón de correo preparado abrirá la aplicación de correo de la persona visitante; no es un envío automático ni requiere backend. La copia y descarga siguen disponibles como alternativa.
 
 ## Imágenes y alcance
 

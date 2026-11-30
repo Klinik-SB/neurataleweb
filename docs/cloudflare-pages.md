@@ -53,7 +53,6 @@ El cálculo de primera carga suma el HTML, los recursos enlazados y los `src` po
 ## Pendientes para habilitar la versión pública
 
 - Crear/conectar el proyecto de Pages y comprobar su primera compilación antes de asociar el dominio.
-- Confirmar el correo institucional real. Mientras tanto se conserva el ejemplo reservado solicitado por el usuario; no se envía correo hacia él.
 - Confirmar los accesos de otras soluciones. Hoy sólo se configura la URL productiva conocida de HCOP.
 - Definir razón social, domicilio y CUIT si se van a incluir. No inventar datos institucionales.
 - Decidir qué fotografías de archivo se sustituyen por material propio. Las dos imágenes descritas en `docs/photo-credits.md` se mantienen como ilustraciones, con sus créditos.
